@@ -1,2 +1,3 @@
 - [软件开发计划](https://github.com/hbzs/FGP/wiki/软件开发计划)
 - [个人计划](https://github.com/hbzs/FGP/wiki/个人计划)
+- [星值相关](https://github.com/hbzs/FGP/wiki/星值相关)
