@@ -1,2 +1,2 @@
 - [软件开发计划](https://github.com/hbzs/FGP/wiki/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%AE%A1%E5%88%92)
-- [三月苦短](https://github.com/hbzs/FGP/wiki/%E4%B8%89%E6%9C%88%E8%8B%A6%E7%9F%AD)
+- [个人计划](https://github.com/hbzs/FGP/wiki/个人计划)
