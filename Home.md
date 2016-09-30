@@ -1,2 +1,2 @@
-- [软件开发计划](https://github.com/hbzs/FGP/wiki/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%AE%A1%E5%88%92)
+- [软件开发计划](https://github.com/hbzs/FGP/wiki/软件开发计划)
 - [个人计划](https://github.com/hbzs/FGP/wiki/个人计划)
